@@ -4,7 +4,7 @@ A study of four Moradune drawings, with 24 lossless crops covering the face, bod
 
 ![Full-body Moradune ink illustration showing pointed ears, clawed hands and feet, and a banded tail](images/moradune-reference.png)
 
-*Full-body synthesis from the studies. The illustration shows one possible design and serves as a visual reference alongside the four source records.*
+*Full-body illustration credited to **Maufus**. This synthesis draws on the studies. The illustration shows one possible design and serves as a visual reference alongside the four source records.*
 
 ## Start here
 
