@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "dancing": "forensic/dancing.json",
+    "dancing_two": "forensic/dancing_two.json",
+    "devious": "forensic/devious.json",
+    "hat_study": "forensic/hat_study.json"
+  },
+  "face": {
+    "recurring": [
+      "Projecting lateral ear silhouette",
+      "Concentrated dark marks around brow and mouth",
+      "Short projecting muzzle in the clearer views"
+    ],
+    "variants": {
+      "dancing": "Broad near-frontal grin",
+      "dancing_two": "Oblique tongue-out expression",
+      "devious": "Tucked head and darker overlap",
+      "hat_study": "Hat-shaded brow and compressed expression"
+    }
+  },
+  "body": {
+    "recurring": "Broad shoulder-to-torso span in the visible projections, with strongly pose-dependent limb overlap. Clothing controls much of the silhouette in both dancers and the hat study.",
+    "variants": "Dance sheets show raised-foot poses with a supporting foot. Devious offers a markedly lowered head and arched back. the hat study provides an upper-body and clothing view."
+  },
+  "extremities": {
+    "recurring": "Curved claw-like tips visible on several hands and feet. Counts depend on occlusion and line clarity.",
+    "tail": "Both dance views support a tapered transversely marked tail. Other views leave extent and attachment unresolved."
+  },
+  "limits": "No calibrated scale, depth, material, digit count, or pigmentation. The two dance images show different poses and should not be pooled as fixed measurements."
+}
