@@ -1,5 +1,7 @@
 # Moradune Forensic Image Study
 
+**Public discovery:** [Research directory](https://dastardlyrat.github.io/research.html) · [Machine index](https://dastardlyrat.github.io/machine.html) · [Component map](https://dastardlyrat.github.io/repositories/moradune-forensic-image-study/index.json). Reference-only navigation; no execution or production authority.
+
 A study of four Moradune drawings, with 24 lossless crops covering the face, body, hands, feet, and tail.
 
 ![Full-body Moradune ink illustration showing pointed ears, clawed hands and feet, and a banded tail](images/moradune-reference.png)
