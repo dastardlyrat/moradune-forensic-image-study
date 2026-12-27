@@ -1,3 +1,5 @@
+# Moradune Character Design and Forensic Image Reference Studies
+
 # Moradune Forensic Image Study
 
 **Public discovery:** [Research directory](https://dastardlyrat.github.io/research.html) · [Machine index](https://dastardlyrat.github.io/machine.html) · [Component map](https://dastardlyrat.github.io/repositories/moradune-forensic-image-study/index.json). Reference-only navigation; no execution or production authority.
